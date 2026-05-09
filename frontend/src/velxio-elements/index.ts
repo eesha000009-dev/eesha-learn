@@ -1,10 +1,10 @@
 /**
- * Velxio-local custom elements.
+ * Eesha Learn-local custom elements.
  *
  * These are wokwi-style web components that live IN this project rather
  * than in the upstream `@wokwi/elements` package — useful when we don't
  * have push access to wokwi/wokwi-elements but still need to ship new
- * parts. Velxio-originals use the `velxio-` prefix (e.g.
+ * parts. Eesha Learn-originals use the `velxio-` prefix (e.g.
  * `<velxio-capacitor-electrolytic>`); local fallbacks for upstream names
  * (e.g. `<wokwi-capacitor>`, `<wokwi-inductor>`) are guarded against
  * double-registration so they only kick in if `@wokwi/elements` isn't loaded.

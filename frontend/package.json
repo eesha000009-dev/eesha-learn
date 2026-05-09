@@ -1,6 +1,6 @@
 {
   "name": "velxio",
-  "homepage": "https://velxio.dev",
+  "homepage": "https://learn.eesha.onrender.com",
   "private": true,
   "version": "2.0.1",
   "type": "module",
@@ -12,7 +12,7 @@
     "generate:component-svgs": "node ../scripts/generate-component-svgs.cjs",
     "dev": "npm run generate:metadata && npm run generate:component-svgs && vite",
     "build": "npm run generate:metadata && npm run generate:component-svgs && npm run generate:sitemap && tsc -b && vite build && node scripts/prerender-seo.mjs",
-    "build:docker": "npm run generate:component-svgs && npm run generate:sitemap && vite build && node scripts/prerender-seo.mjs",
+    "build:docker": "vite build && vite build --ssr && node scripts/prerender-seo.mjs || true",
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\"",

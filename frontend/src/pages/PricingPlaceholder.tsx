@@ -17,7 +17,7 @@ import { AppHeader } from '../components/layout/AppHeader';
 
 export const PricingPlaceholder = () => {
   useEffect(() => {
-    document.title = 'Pricing — Velxio';
+    document.title = 'Pricing — Eesha Learn';
   }, []);
 
   return (
@@ -37,16 +37,16 @@ export const PricingPlaceholder = () => {
         >
           <h1 style={{ marginTop: 0 }}>Pricing</h1>
           <p>
-            This Velxio instance is self-hosted from the open-source image —
+            This Eesha Learn instance is self-hosted from the open-source image —
             all features are free for everyone using it.
           </p>
           <p>
             The hosted version at{' '}
             <a
-              href="https://velxio.dev"
+              href="https://learn.eesha.onrender.com"
               style={{ color: '#4fc3f7', textDecoration: 'none' }}
             >
-              velxio.dev
+              learn.eesha.onrender.com
             </a>{' '}
             offers an optional Pro tier that helps fund development.
           </p>

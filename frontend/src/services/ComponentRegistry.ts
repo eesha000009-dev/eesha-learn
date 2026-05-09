@@ -79,7 +79,7 @@ export class ComponentRegistry {
         tags: ['raspberry', 'pi', 'rp3', 'board', 'qemu', 'linux'],
       });
 
-      // Inject SPICE probe instruments — these are Velxio-specific React
+      // Inject SPICE probe instruments — these are Eesha Learn-specific React
       // components (not wokwi web elements), so they have no auto-generated
       // metadata but still need a registry entry so the picker can offer
       // them and the canvas can resolve them by id.
@@ -179,7 +179,7 @@ export class ComponentRegistry {
   /**
    * Merge additional components into the registry from an external source.
    *
-   * Used by private overlays (e.g. the velxio.dev pro overlay) to add
+   * Used by private overlays (e.g. the learn.eesha.onrender.com pro overlay) to add
    * premium components after the default `/components-metadata.json` has
    * loaded. Components with an existing `id` are replaced; new ones are
    * appended. Categories and search index are rebuilt.

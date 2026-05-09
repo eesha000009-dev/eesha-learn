@@ -8,7 +8,7 @@
  *
  *     python test/test_100_days/_emit_examples_data.py
  *
- * Only the projects Velxio can run end-to-end are emitted (49/78 at the
+ * Only the projects Eesha Learn can run end-to-end are emitted (49/78 at the
  * time of generation — see test/test_100_days/README.md for the full
  * compatibility matrix). Each example is a MicroPython project; the
  * editor switches into MicroPython mode automatically when one of these

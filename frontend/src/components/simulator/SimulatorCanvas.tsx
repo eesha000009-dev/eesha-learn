@@ -1989,9 +1989,9 @@ export const SimulatorCanvas = ({ headerSlot }: SimulatorCanvasProps = {}) => {
                     onClick={() => hasIp && window.open(gatewayUrl, '_blank')}
                     title={
                       hasIp
-                        ? `WiFi: ${activeBoard.wifiStatus.ssid ?? 'Velxio-GUEST'} — IP: ${activeBoard.wifiStatus.ip}\nClick to open IoT Gateway ↗`
+                        ? `WiFi: ${activeBoard.wifiStatus.ssid ?? 'EeshaLearn-GUEST'} — IP: ${activeBoard.wifiStatus.ip}\nClick to open IoT Gateway ↗`
                         : status === 'connected'
-                          ? `WiFi: ${activeBoard.wifiStatus.ssid ?? 'Velxio-GUEST'} — Connecting...`
+                          ? `WiFi: ${activeBoard.wifiStatus.ssid ?? 'EeshaLearn-GUEST'} — Connecting...`
                           : status === 'initializing'
                             ? 'WiFi: Initializing...'
                             : 'WiFi: Disconnected'

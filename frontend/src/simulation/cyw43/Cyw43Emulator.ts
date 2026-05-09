@@ -16,7 +16,7 @@
  *
  *   Tier 0  ✅  — handshake, F0/F1 register state, gpioout LED IOCTL
  *   Tier 1  ✅  — full IOCTL surface (UP/DOWN/SET_INFRA/SET_AUTH/…),
- *                 SDPCM event injection, scan returns Velxio-GUEST,
+ *                 SDPCM event injection, scan returns Eesha Learn-GUEST,
  *                 SET_SSID drives the link state machine
  *   Tier 2  🟡  — outbound Ethernet frames on F2 fire ``onPacketOut``;
  *                 inbound packets accepted via ``injectPacket``. The
@@ -72,7 +72,7 @@ export interface PacketOutEvent {
 }
 
 export interface Cyw43EmulatorOptions {
-  /** Override the AP that scan() returns. Defaults to Velxio-GUEST. */
+  /** Override the AP that scan() returns. Defaults to Eesha Learn-GUEST. */
   ap?: VirtualAp;
   /** Override the STA MAC the chip reports. */
   staMac?: Uint8Array;

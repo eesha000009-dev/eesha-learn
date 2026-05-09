@@ -8,7 +8,7 @@ interface Props {
 }
 
 export const GitHubStarBanner: React.FC<Props> = ({ onClose }) => (
-  <div className="gh-star-banner" role="dialog" aria-label="Star Velxio on GitHub">
+  <div className="gh-star-banner" role="dialog" aria-label="Star Eesha Learn on GitHub">
     <div className="gh-star-banner__icon">
       {/* GitHub logo */}
       <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
@@ -17,7 +17,7 @@ export const GitHubStarBanner: React.FC<Props> = ({ onClose }) => (
     </div>
 
     <div className="gh-star-banner__body">
-      <strong>Enjoying Velxio?</strong>
+      <strong>Enjoying Eesha Learn?</strong>
       <p>A ⭐ on GitHub helps more developers discover the project — it only takes 2 seconds!</p>
       <a
         href={GITHUB_URL}

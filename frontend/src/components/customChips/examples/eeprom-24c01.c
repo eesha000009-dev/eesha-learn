@@ -1,5 +1,5 @@
 /*
- * eeprom-24c01.c — Velxio custom chip implementing a 24C01-class I2C EEPROM.
+ * eeprom-24c01.c — Eesha Learn custom chip implementing a 24C01-class I2C EEPROM.
  *
  * 128 bytes (datasheet says 1 Kbit = 128 × 8). Address pins A0..A2 set the
  * three low bits of the 7-bit I2C address (base 0x50).

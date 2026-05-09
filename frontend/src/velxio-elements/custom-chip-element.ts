@@ -1,6 +1,6 @@
 /**
- * <velxio-custom-chip> — Web Component that renders a Velxio custom chip
- * (DIP-style chip body + labelled pins) on the Velxio canvas.
+ * <velxio-custom-chip> — Web Component that renders an Eesha Learn custom chip
+ * (DIP-style chip body + labelled pins) on the Eesha Learn canvas.
  *
  * Reads `chipJson` (JSON string with `pins: string[]`) from a property and
  * exposes a `pinInfo` getter that DynamicComponent + PinOverlay consume to
@@ -24,7 +24,7 @@ interface PinInfo {
   signals?: string[];
 }
 
-class VelxioCustomChip extends HTMLElement {
+class EeshaLearnCustomChip extends HTMLElement {
   private _chipJson: string =
     '{"name":"Custom Chip","pins":["IN","OUT","GND","VCC"]}';
   private _chipName: string = 'Custom Chip';
@@ -227,7 +227,7 @@ function escapeText(s: string): string {
 }
 
 if (typeof customElements !== 'undefined' && !customElements.get('velxio-custom-chip')) {
-  customElements.define('velxio-custom-chip', VelxioCustomChip);
+  customElements.define('velxio-custom-chip', EeshaLearnCustomChip);
 }
 
 // React JSX intrinsic typing

@@ -17,7 +17,7 @@ const META = getSeoMeta('/spice-simulator')!;
 const FAQ_ITEMS = [
   {
     q: 'Is this real ngspice running in my browser?',
-    a: 'Yes. Velxio loads ngspice compiled to WebAssembly via the open-source eecircuit-engine. The same SPICE engine that powers professional EDA workflows runs in your browser tab — no server, no install.',
+    a: 'Yes. Eesha Learn loads ngspice compiled to WebAssembly via the open-source eecircuit-engine. The same SPICE engine that powers professional EDA workflows runs in your browser tab — no server, no install.',
   },
   {
     q: 'What kind of analysis does it run?',
@@ -29,7 +29,7 @@ const FAQ_ITEMS = [
   },
   {
     q: 'Can I write raw SPICE netlists?',
-    a: 'Velxio builds the netlist for you from the schematic — wire components on the canvas and the simulator generates the SPICE cards. You don’t have to handwrite netlists, but the underlying engine is full ngspice and accepts standard device cards.',
+    a: 'Eesha Learn builds the netlist for you from the schematic — wire components on the canvas and the simulator generates the SPICE cards. You don’t have to handwrite netlists, but the underlying engine is full ngspice and accepts standard device cards.',
   },
   {
     q: 'Does it include instruments?',
@@ -45,13 +45,13 @@ const JSON_LD: object[] = [
   {
     '@context': 'https://schema.org',
     '@type': 'SoftwareApplication',
-    name: 'Velxio — Free Online SPICE Simulator (ngspice-WASM)',
+    name: 'Eesha Learn — Free Online SPICE Simulator (ngspice-WASM)',
     applicationCategory: 'DeveloperApplication',
     applicationSubCategory: 'SPICE Circuit Simulator',
     operatingSystem: 'Any (browser-based)',
     description:
       'Free online SPICE simulator running ngspice in WebAssembly. Real device models, full Modified Nodal Analysis, live oscilloscope and meters. Co-simulates with Arduino, ESP32, RP2040, and ATtiny85 firmware.',
-    url: 'https://velxio.dev/spice-simulator',
+    url: 'https://learn.eesha.onrender.com/spice-simulator',
     offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
     author: { '@type': 'Person', name: 'David Montero Crespo' },
     license: 'https://www.gnu.org/licenses/agpl-3.0.html',
@@ -69,12 +69,12 @@ const JSON_LD: object[] = [
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Velxio', item: 'https://velxio.dev/' },
+      { '@type': 'ListItem', position: 1, name: 'Eesha Learn', item: 'https://learn.eesha.onrender.com/' },
       {
         '@type': 'ListItem',
         position: 2,
         name: 'SPICE Simulator',
-        item: 'https://velxio.dev/spice-simulator',
+        item: 'https://learn.eesha.onrender.com/spice-simulator',
       },
     ],
   },
@@ -95,7 +95,7 @@ export const SpiceSimulatorPage: React.FC = () => {
             <span className="accent">Real ngspice, in your browser</span>
           </h1>
           <p className="subtitle">
-            Velxio runs the open-source ngspice engine compiled to WebAssembly. Real device models,
+            Eesha Learn runs the open-source ngspice engine compiled to WebAssembly. Real device models,
             full Modified Nodal Analysis, live transient simulation — and you can wire it to real
             Arduino / ESP32 / RP2040 firmware. Free, no install, no account.
           </p>
@@ -108,7 +108,7 @@ export const SpiceSimulatorPage: React.FC = () => {
               Open SPICE Simulator →
             </Link>
             <Link to="/v2-5" className="seo-btn-secondary">
-              See Velxio 2.5 Release
+              See Eesha Learn 2.5 Release
             </Link>
           </div>
           <p className="seo-trust">
@@ -118,10 +118,10 @@ export const SpiceSimulatorPage: React.FC = () => {
 
         {/* Why */}
         <section className="seo-section">
-          <h2>Why Velxio for SPICE?</h2>
+          <h2>Why Eesha Learn for SPICE?</h2>
           <p className="lead">
             Browser SPICE has historically meant either no SPICE at all (linear approximators) or
-            hosted-only tools that need an account. Velxio runs the real engine, locally, for free.
+            hosted-only tools that need an account. Eesha Learn runs the real engine, locally, for free.
           </p>
           <div className="seo-grid">
             <div className="seo-card">
@@ -222,7 +222,7 @@ export const SpiceSimulatorPage: React.FC = () => {
           <div className="seo-internal-links">
             <Link to="/circuit-simulator">Circuit Simulator</Link>
             <Link to="/electronics-simulator">Electronics Simulator</Link>
-            <Link to="/v2-5">Velxio 2.5 Release</Link>
+            <Link to="/v2-5">Eesha Learn 2.5 Release</Link>
             <Link to="/examples">Analog Examples</Link>
             <Link to="/arduino-simulator">Arduino Simulator</Link>
             <Link to="/esp32-simulator">ESP32 Simulator</Link>

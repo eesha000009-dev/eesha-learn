@@ -10,9 +10,9 @@ export const UserProfilePage: React.FC = () => {
   const { username } = useParams<{ username: string }>();
 
   useSEO({
-    title: `${username ?? 'User'} — Velxio Profile`,
-    description: `View Arduino and ESP32 projects by ${username ?? 'this user'} on Velxio.`,
-    url: `https://velxio.dev/${username ?? ''}`,
+    title: `${username ?? 'User'} — Eesha Learn Profile`,
+    description: `View Arduino and ESP32 projects by ${username ?? 'this user'} on Eesha Learn.`,
+    url: `https://learn.eesha.onrender.com/${username ?? ''}`,
     noindex: true,
   });
   const user = useAuthStore((s) => s.user);

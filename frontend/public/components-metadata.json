@@ -816,7 +816,7 @@
         "refreshMs": 50
       },
       "pinCount": 8,
-      "$comment": "ePaper / e-Ink panels — Velxio-native components. The Web Component is `velxio-epaper`; the panel size + palette is selected via the `panelKind` property. See docs/wiki/epaper-emulation.md.",
+      "$comment": "ePaper / e-Ink panels — Eesha Learn-native components. The Web Component is `velxio-epaper`; the panel size + palette is selected via the `panelKind` property. See docs/wiki/epaper-emulation.md.",
       "id": "epaper-1in54-bw",
       "tagName": "velxio-epaper",
       "name": "ePaper 1.54\" (200×200, B/W)",

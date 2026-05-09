@@ -8,10 +8,10 @@ import { trackSignUp } from '../utils/analytics';
 
 export const RegisterPage: React.FC = () => {
   useSEO({
-    title: 'Create Account — Velxio',
+    title: 'Create Account — Eesha Learn',
     description:
-      'Create a free Velxio account to save your Arduino projects and share simulations.',
-    url: 'https://velxio.dev/register',
+      'Create a free Eesha Learn account to save your Arduino projects and share simulations.',
+    url: 'https://learn.eesha.onrender.com/register',
     noindex: true,
   });
   const navigate = useNavigate();

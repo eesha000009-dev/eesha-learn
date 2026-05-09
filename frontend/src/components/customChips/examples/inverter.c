@@ -1,5 +1,5 @@
 /*
- * inverter.c — minimal Velxio custom chip
+ * inverter.c — minimal Eesha Learn custom chip
  *
  * Two pins: IN (input) and OUT (output). OUT mirrors the inverse of IN.
  *

@@ -1,5 +1,5 @@
 /**
- * Pre-built example chips shipped with Velxio. Sources live in `examples/`
+ * Pre-built example chips shipped with Eesha Learn. Sources live in `examples/`
  * and are loaded at build time via Vite's `?raw` query so they end up as
  * inline string constants in the bundle.
  *

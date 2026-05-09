@@ -62,7 +62,7 @@ const CircuitSchematic = () => (
 
     {/* Silkscreen header */}
     <text x="12" y="14" fill="#092010" fontFamily="monospace" fontSize="6.5" letterSpacing="0.8">
-      VELXIO BLINK DEMO
+      EESHA LEARN BLINK DEMO
     </text>
     <text
       x="388"
@@ -382,7 +382,7 @@ const CircuitSchematic = () => (
       MIT LICENSE
     </text>
     <text x="388" y="263" textAnchor="end" fill="#092010" fontFamily="monospace" fontSize="6">
-      velxio.dev
+      learn.eesha.onrender.com
     </text>
   </svg>
 );
@@ -752,18 +752,18 @@ export const LandingPage: React.FC = () => {
       mainEntity: [
         {
           '@type': 'Question',
-          name: 'Is Velxio free?',
+          name: 'Is Eesha Learn free?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. Velxio is completely free and open-source under the GNU AGPLv3 license. No account required, no cloud subscription. Run it at velxio.dev or self-host with one Docker command.',
+            text: 'Yes. Eesha Learn is completely free and open-source under the GNU AGPLv3 license. No account required, no cloud subscription. Run it at learn.eesha.onrender.com or self-host with one Docker command.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Can Velxio simulate analog circuits?',
+          name: 'Can Eesha Learn simulate analog circuits?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. Velxio 2.5 includes real-time SPICE analog simulation via ngspice compiled to WebAssembly. You can mix passive and active analog parts (resistors, capacitors, op-amps, BJTs, MOSFETs, regulators, diodes) with Arduino, ESP32, and RP2040 firmware on the same canvas — GPIO drives SPICE nets, ADC reads solved node voltages.',
+            text: 'Yes. Eesha Learn 2.5 includes real-time SPICE analog simulation via ngspice compiled to WebAssembly. You can mix passive and active analog parts (resistors, capacitors, op-amps, BJTs, MOSFETs, regulators, diodes) with Arduino, ESP32, and RP2040 firmware on the same canvas — GPIO drives SPICE nets, ADC reads solved node voltages.',
           },
         },
         {
@@ -771,12 +771,12 @@ export const LandingPage: React.FC = () => {
           name: 'Can I create my own custom chips?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. Velxio implements the Wokwi Custom Chips API. Write your chip in C, Rust, or AssemblyScript; Velxio compiles it to WebAssembly and runs it on the canvas like any other component, with pin I/O, attribute reads, timers, and I²C/SPI bus integration.',
+            text: 'Yes. Eesha Learn implements the Wokwi Custom Chips API. Write your chip in C, Rust, or AssemblyScript; Eesha Learn compiles it to WebAssembly and runs it on the canvas like any other component, with pin I/O, attribute reads, timers, and I²C/SPI bus integration.',
           },
         },
         {
           '@type': 'Question',
-          name: 'Does Velxio work offline?',
+          name: 'Does Eesha Learn work offline?',
           acceptedAnswer: {
             '@type': 'Answer',
             text: 'The SPICE solver and the AVR / RP2040 CPU emulators run in your browser. Xtensa and RISC-V boards (ESP32, ESP32-S3, ESP32-C3, CH32V003) and Raspberry Pi 3 Linux run through QEMU lcgamboa, bundled in the Docker image. Compilation of Arduino sketches requires the arduino-cli backend. Self-hosted Docker deployments work fully offline once running.',
@@ -784,18 +784,18 @@ export const LandingPage: React.FC = () => {
         },
         {
           '@type': 'Question',
-          name: 'What boards does Velxio support?',
+          name: 'What boards does Eesha Learn support?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Velxio supports 19 boards across 5 CPU architectures: AVR8 (Arduino Uno, Nano, Mega 2560, ATtiny85, Leonardo, Pro Mini), RP2040 (Raspberry Pi Pico, Pico W), RISC-V (ESP32-C3, XIAO ESP32-C3, CH32V003), Xtensa QEMU (ESP32, ESP32-S3, ESP32-CAM, Nano ESP32), and ARM Cortex-A53 QEMU (Raspberry Pi 3B running Linux).',
+            text: 'Eesha Learn supports 19 boards across 5 CPU architectures: AVR8 (Arduino Uno, Nano, Mega 2560, ATtiny85, Leonardo, Pro Mini), RP2040 (Raspberry Pi Pico, Pico W), RISC-V (ESP32-C3, XIAO ESP32-C3, CH32V003), Xtensa QEMU (ESP32, ESP32-S3, ESP32-CAM, Nano ESP32), and ARM Cortex-A53 QEMU (Raspberry Pi 3B running Linux).',
           },
         },
         {
           '@type': 'Question',
-          name: 'Is Velxio a Wokwi / Falstad / Tinkercad alternative?',
+          name: 'Is Eesha Learn a Wokwi / Falstad / Tinkercad alternative?',
           acceptedAnswer: {
             '@type': 'Answer',
-            text: 'Yes. Velxio is a free, self-hosted alternative to Wokwi for microcontroller simulation, and a more accurate alternative to Falstad and Tinkercad for analog circuits — Velxio runs the real ngspice engine and also runs the firmware on the microcontroller driving the circuit, all in one tool.',
+            text: 'Yes. Eesha Learn is a free, self-hosted alternative to Wokwi for microcontroller simulation, and a more accurate alternative to Falstad and Tinkercad for analog circuits — Eesha Learn runs the real ngspice engine and also runs the firmware on the microcontroller driving the circuit, all in one tool.',
           },
         },
       ],
@@ -849,7 +849,7 @@ export const LandingPage: React.FC = () => {
             <source srcSet="/marketing/hero-editor.png" type="image/png" />
             <img
               src="/marketing/hero-editor.png"
-              alt="Velxio editor with Arduino Uno traffic-light circuit"
+              alt="Eesha Learn editor with Arduino Uno traffic-light circuit"
               className="hero-preview-img"
               loading="eager"
               fetchPriority="high"
@@ -1219,7 +1219,7 @@ export const LandingPage: React.FC = () => {
           </div>
           <h2 className="support-title">Support the project</h2>
           <p className="support-sub">
-            Velxio is free and open source. If it saves you time, consider supporting its
+            Eesha Learn is free and open source. If it saves you time, consider supporting its
             development.
           </p>
           <div className="support-btns">
@@ -1250,7 +1250,7 @@ export const LandingPage: React.FC = () => {
       <footer className="landing-footer">
         <div className="footer-brand">
           <IcoChip />
-          <span>Velxio</span>
+          <span>Eesha Learn</span>
         </div>
         <div className="footer-links">
           <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer" onClick={trackVisitGitHub}>

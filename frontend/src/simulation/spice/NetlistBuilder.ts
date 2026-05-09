@@ -1,5 +1,5 @@
 /**
- * NetlistBuilder — turn a Velxio circuit (components + wires + board pin
+ * NetlistBuilder — turn a Eesha Learn circuit (components + wires + board pin
  * state) into a complete ngspice netlist string.
  *
  * Algorithm (see plan phase_8_velxio_implementation §5):
@@ -119,7 +119,7 @@ export function buildNetlist(input: BuildNetlistInput): BuildNetlistResult {
   }
 
   // ── 8. Compose netlist ────────────────────────────────────────────────────
-  const lines: string[] = [`* Velxio circuit @ ${new Date().toISOString()}`];
+  const lines: string[] = [`* Eesha Learn circuit @ ${new Date().toISOString()}`];
   lines.push(...cards);
   lines.push(...modelLines);
   lines.push(...extraCards);

@@ -1,7 +1,7 @@
 /**
  * ChipRuntime — TypeScript port of test/test_custom_chips/src/ChipRuntime.js.
  *
- * Loads a Velxio custom-chip WASM, wires its imports to host services
+ * Loads an Eesha Learn custom-chip WASM, wires its imports to host services
  * (PinManager, I2CBusManager, SPIBus, attribute storage, timer queue), and
  * dispatches its callbacks back into the simulator. One ChipInstance per
  * chip dropped on the canvas.

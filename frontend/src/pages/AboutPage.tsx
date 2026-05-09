@@ -57,9 +57,9 @@ export const AboutPage: React.FC = () => {
     jsonLd: {
       '@context': 'https://schema.org',
       '@type': 'AboutPage',
-      name: 'About Velxio',
-      description: 'Learn about Velxio and its creator David Montero Crespo.',
-      url: 'https://velxio.dev/about',
+      name: 'About Eesha Learn',
+      description: 'Learn about Eesha Learn and its creator David Montero Crespo.',
+      url: 'https://learn.eesha.onrender.com/about',
     },
   });
 
@@ -70,7 +70,7 @@ export const AboutPage: React.FC = () => {
       {/* Hero */}
       <section className="about-hero">
         <div className="about-hero-inner">
-          <h1 className="about-hero-title">About Velxio</h1>
+          <h1 className="about-hero-title">About Eesha Learn</h1>
           <p className="about-hero-sub">
             A free, open-source embedded systems emulator — built by a single developer with a
             passion for hardware and open source.
@@ -84,7 +84,7 @@ export const AboutPage: React.FC = () => {
           <div className="about-story">
             <h2 className="about-heading">The Story</h2>
             <p>
-              Velxio started as a personal exploration into how microcontroller emulators work
+              Eesha Learn started as a personal exploration into how microcontroller emulators work
               internally — CPU instructions, memory management, peripheral timing, and low-level
               architecture. What began as a learning project during a vacation quickly grew into
               something bigger.
@@ -98,12 +98,12 @@ export const AboutPage: React.FC = () => {
               </strong>
             </p>
             <p>
-              Velxio v1 launched on Product Hunt and Hacker News, supporting Arduino Uno and
+              Eesha Learn v1 launched on Product Hunt and Hacker News, supporting Arduino Uno and
               Raspberry Pi Pico. The feedback from the maker and embedded community was incredible —
               and it pushed the project forward.
             </p>
             <p>
-              <strong>Velxio 2.0</strong> shipped with ESP32 emulation via QEMU (using the lcgamboa
+              <strong>Eesha Learn 2.0</strong> shipped with ESP32 emulation via QEMU (using the lcgamboa
               fork), a Raspberry Pi 3 running real Linux, RISC-V support for ESP32-C3 and CH32V003,
               realistic sensor simulation (DHT22, HC-SR04, WS2812B NeoPixel), and 19 boards across 5
               CPU architectures — all running real compiled code.
@@ -184,7 +184,7 @@ export const AboutPage: React.FC = () => {
         <div className="about-container">
           <h2 className="about-heading">Open Source Philosophy</h2>
           <p>
-            Velxio is <strong>100% open source</strong> under the AGPLv3 license. No cloud
+            Eesha Learn is <strong>100% open source</strong> under the AGPLv3 license. No cloud
             dependency, no student accounts, no data leaving your network. Universities and
             bootcamps can deploy it on their own servers with a single Docker command and give every
             student access to a complete embedded development environment — for free.
@@ -231,11 +231,11 @@ export const AboutPage: React.FC = () => {
             </li>
           </ul>
           <p>
-            Velxio was inspired by{' '}
+            Eesha Learn was inspired by{' '}
             <a href="https://wokwi.com" target="_blank" rel="noopener noreferrer">
               Wokwi
             </a>
-            , which is a fantastic tool. The goal of Velxio is to take a different path: fully open
+            , which is a fantastic tool. The goal of Eesha Learn is to take a different path: fully open
             source, self-hostable, and supporting multiple heterogeneous boards in the same circuit.
           </p>
         </div>
@@ -348,7 +348,7 @@ export const AboutPage: React.FC = () => {
           <div className="about-releases">
             <Link to="/v2-5" className="about-release-card about-release-card-latest">
               <span className="about-release-tag">Latest</span>
-              <h3>Velxio 2.5</h3>
+              <h3>Eesha Learn 2.5</h3>
               <p className="about-release-tagline">Arduino meets SPICE in your browser</p>
               <p className="about-release-blurb">
                 Real-time analog circuit simulation via ngspice-WASM, wired to Arduino, ESP32 and
@@ -358,7 +358,7 @@ export const AboutPage: React.FC = () => {
               <span className="about-release-link">Read the launch notes →</span>
             </Link>
             <Link to="/v2" className="about-release-card">
-              <h3>Velxio 2.0</h3>
+              <h3>Eesha Learn 2.0</h3>
               <p className="about-release-tagline">Multi-board canvas, ESP32, Raspberry Pi 3</p>
               <p className="about-release-blurb">
                 Full QEMU-driven ESP32 emulation with WiFi/BLE, Raspberry Pi 3B Linux, MicroPython
@@ -466,7 +466,7 @@ export const AboutPage: React.FC = () => {
       {/* CTA */}
       <section className="about-cta">
         <div className="about-container">
-          <h2>Ready to try Velxio?</h2>
+          <h2>Ready to try Eesha Learn?</h2>
           <p>No signup required. Runs 100% in your browser. Free and open source.</p>
           <div className="about-cta-btns">
             <Link to="/editor" className="about-btn-primary">
@@ -488,7 +488,7 @@ export const AboutPage: React.FC = () => {
       <footer className="landing-footer">
         <div className="footer-brand">
           <IcoChip />
-          <span>Velxio</span>
+          <span>Eesha Learn</span>
         </div>
         <div className="footer-links">
           <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
