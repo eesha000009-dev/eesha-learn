@@ -23,9 +23,6 @@ if [ ! -f /root/.arduino15/arduino-cli.yaml ]; then
     arduino-cli config add board_manager.additional_urls \
         https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json 2>/dev/null || true
     # ATTinyCore (Spence Konde) — needed for ATtiny85 FQBNs.
-    # Without this URL `core install ATTinyCore:avr` fails with
-    #   "Platform 'ATTinyCore:avr' not found: platform not installed".
-    # See https://github.com/SpenceKonde/ATTinyCore
     arduino-cli config add board_manager.additional_urls \
         http://drazzy.com/package_drazzy.com_index.json 2>/dev/null || true
 fi
@@ -38,8 +35,6 @@ arduino-cli core install rp2040:rp2040 2>/dev/null || true
 arduino-cli core install ATTinyCore:avr 2>/dev/null || true
 
 # ESP32 compilation now uses ESP-IDF instead of arduino-cli.
-# arduino-cli ESP32 core is no longer needed for QEMU-compatible builds.
-# If ESP-IDF is not available, fall back to arduino-cli ESP32 core.
 if [ -f /opt/esp-idf/export.sh ]; then
     echo "🔧 Sourcing ESP-IDF environment..."
     . /opt/esp-idf/export.sh || true
@@ -57,20 +52,26 @@ else
 fi
 
 # Start FastAPI backend in the background on port 8001
-echo "🚀 Starting Velxio Backend..."
+echo "🚀 Starting Eesha Learn Backend..."
 uvicorn app.main:app --host 127.0.0.1 --port 8001 &
 UVICORN_PID=$!
 
 # Wait for backend to be healthy before starting nginx
 sleep 2
 
+# Render assigns a dynamic port via the PORT environment variable.
+# Patch nginx.conf to listen on that port instead of the default 80.
+NGINX_PORT="${PORT:-80}"
+echo "🌐 Patching nginx to listen on port ${NGINX_PORT}..."
+sed -i "s/listen 80 default_server;/listen ${NGINX_PORT} default_server;/" /etc/nginx/conf.d/default.conf
+sed -i "s/listen \[::\]:80 default_server;/listen [::]:${NGINX_PORT} default_server;/" /etc/nginx/conf.d/default.conf
+
 # Start Nginx in the background (not exec — we need to monitor both)
-echo "🌐 Starting Nginx Web Server on port 80..."
+echo "🌐 Starting Nginx Web Server on port ${NGINX_PORT}..."
 nginx -g "daemon off;" &
 NGINX_PID=$!
 
 # Exit as soon as either process dies so Docker can restart the container.
-# wait -n requires bash 4.3+ (standard on Debian Bullseye / Ubuntu 20.04+).
 wait -n $UVICORN_PID $NGINX_PID
 EXIT_CODE=$?
 

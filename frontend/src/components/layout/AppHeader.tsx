@@ -66,6 +66,7 @@ export const AppHeader: React.FC<AppHeaderProps> = ({ autoSave }) => {
   const currentProject = useProjectStore((s) => s.currentProject);
   const [dropdownOpen, setDropdownOpen] = useState(false);
   const [menuOpen, setMenuOpen] = useState(false);
+  const [productsOpen, setProductsOpen] = useState(false);
   const [showShareModal, setShowShareModal] = useState(false);
   const dropdownRef = useRef<HTMLDivElement>(null);
 
@@ -74,6 +75,7 @@ export const AppHeader: React.FC<AppHeaderProps> = ({ autoSave }) => {
       if (dropdownRef.current && !dropdownRef.current.contains(e.target as Node)) {
         setDropdownOpen(false);
       }
+      setProductsOpen(false);
     };
     document.addEventListener('mousedown', handler);
     return () => document.removeEventListener('mousedown', handler);
@@ -82,6 +84,7 @@ export const AppHeader: React.FC<AppHeaderProps> = ({ autoSave }) => {
   // Close mobile menu on route change
   useEffect(() => {
     setMenuOpen(false);
+    setProductsOpen(false);
   }, [location.pathname]);
 
   const handleLogout = async () => {
@@ -134,6 +137,76 @@ export const AppHeader: React.FC<AppHeaderProps> = ({ autoSave }) => {
             <Link to="/about" className={'header-nav-link' + isActive('/about')}>
               About
             </Link>
+            {/* Our Products dropdown */}
+            <div style={{ position: 'relative' }}>
+              <button
+                className="header-nav-link"
+                onClick={() => setProductsOpen((v) => !v)}
+                style={{
+                  background: 'none',
+                  border: 'none',
+                  cursor: 'pointer',
+                  color: 'inherit',
+                  font: 'inherit',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: 4,
+                  padding: 0,
+                }}
+              >
+                Our Products
+                <svg width="10" height="10" viewBox="0 0 10 10" fill="currentColor" style={{ marginTop: 1 }}>
+                  <path d={productsOpen ? 'M2 7L5 3L8 7' : 'M2 3L5 7L8 3'} />
+                </svg>
+              </button>
+              {productsOpen && (
+                <div
+                  style={{
+                    position: 'absolute',
+                    top: '120%',
+                    left: 0,
+                    background: '#252526',
+                    border: '1px solid #3c3c3c',
+                    borderRadius: 6,
+                    minWidth: 200,
+                    zIndex: 100,
+                    boxShadow: '0 4px 12px rgba(0,0,0,.4)',
+                    padding: '6px 0',
+                  }}
+                >
+                  <a
+                    href="https://eeshamart.onrender.com"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '9px 14px', color: '#ccc', textDecoration: 'none', fontSize: 13 }}
+                    onClick={() => setProductsOpen(false)}
+                  >
+                    <span>Eesha Mart</span>
+                    <span style={{ fontSize: 10, opacity: 0.5 }}>↗</span>
+                  </a>
+                  <a
+                    href="https://juanovacortex.netlify.app"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '9px 14px', color: '#ccc', textDecoration: 'none', fontSize: 13 }}
+                    onClick={() => setProductsOpen(false)}
+                  >
+                    <span>Juanova Cortex</span>
+                    <span style={{ fontSize: 10, opacity: 0.5 }}>↗</span>
+                  </a>
+                  <div style={{ borderTop: '1px solid #3c3c3c', margin: '4px 0' }} />
+                  <a
+                    href="https://learn.eesha.onrender.com"
+                    style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '9px 14px', color: '#3fb950', textDecoration: 'none', fontSize: 13 }}
+                    onClick={() => setProductsOpen(false)}
+                  >
+                    <span>Eesha Learn</span>
+                    <span style={{ fontSize: 10, background: '#3fb950', color: '#000', padding: '1px 6px', borderRadius: 3, fontWeight: 600 }}>You're here</span>
+                  </a>
+                </div>
+              )}
+            </div>
+
             <a
               href={GITHUB_URL}
               target="_blank"

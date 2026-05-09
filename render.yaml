@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: eesha-learn
+    runtime: docker
+    dockerfilePath: ./Dockerfile.standalone
+    plan: free
+    envVars:
+      - key: PORT
+        value: 10000
+      - key: SECRET_KEY
+        generateValue: true
+      - key: VELXIO_PICOW_NET
+        value: "true"
+      - key: DATA_DIR
+        value: /app/data
